@@ -1,4 +1,3 @@
-## Hi there 👋
 # DHL-Label-Tool-Desk 🛒
 
 **Turn catalog chaos into a clean, repeatable store workflow.**
